@@ -1,0 +1,24 @@
+{
+  "name": "breakout-legends",
+  "version": "1.0.0",
+  "description": "Breakout: Legends - Neon Arcade Roguelike Browser Game",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "upgrader": "node upgrader/server.js",
+    "compile": "node upgrader/compile.js"
+  },
+  "dependencies": {
+    "phaser": "^3.70.0"
+  },
+  "devDependencies": {
+    "vite": "^5.2.0",
+    "express": "^4.18.2",
+    "multer": "^1.4.5-lts.1",
+    "archiver": "^6.0.1",
+    "cors": "^2.8.5",
+    "open": "^10.1.0"
+  }
+}
